@@ -1,0 +1,49 @@
+name: movies
+description: "movies"
+publish_to: 'none'  # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1  # تأكد من توافق Dart SDK
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase dependencies
+  firebase_core: ^2.18.0  # نسخة متوافقة مع firebase_auth
+  firebase_auth: ^4.11.0  # نسخة متوافقة مع firebase_core
+
+  flutter_bounceable: ^1.2.0
+  video_player: ^2.10.0
+  google_fonts: ^6.3.1
+  flutter_screenutil: ^5.9.3
+  retrofit: ^4.7.2
+  injectable: ^2.5.1
+  get_it: ^8.2.0
+  logger: ^2.6.1
+  json_annotation: ^4.9.0
+  dio: ^5.9.0
+  dartz: ^0.10.1
+
+  flutter_bloc: ^9.1.1
+  carousel_slider: ^5.1.1
+  equatable: ^2.0.7
+  shared_preferences: ^2.5.3
+  flutter_svg: ^2.2.1
+  video_player_web: ^2.4.0
+  lottie: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  retrofit_generator: ^10.0.5
+  build_runner: ^2.7.1
+  json_serializable: ^6.11.1
+  injectable_generator: ^2.8.1
+
+

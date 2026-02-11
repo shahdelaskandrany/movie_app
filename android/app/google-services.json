@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311679428220",
+    "project_id": "movies-app-bd90e",
+    "storage_bucket": "movies-app-bd90e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311679428220:android:6a2e13923d08741eedcbf9",
+        "android_client_info": {
+          "package_name": "com.example.movies"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpO4JINtQPL1Bb7GjM7P6xEVTUmtMkx9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
